@@ -1,0 +1,39 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Manipulate Health V 1.0.1",
+    "description": "",
+    "uuid": "8895e7a0-ac99-4112-9437-666103f9f30c",
+    "version": [
+      1,
+      0,
+      1
+    ],
+    "min_engine_version": [
+      1,
+      21,
+      100
+    ]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "c08a3ef8-f184-4019-bf54-640c960a97fc",
+      "version": [
+        1,
+        0,
+        1
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "uuid": "98782532-5387-42ec-a74d-da18154df2d3",
+      "version": [
+        1,
+        0,
+        1
+      ]
+    }
+  ]
+}

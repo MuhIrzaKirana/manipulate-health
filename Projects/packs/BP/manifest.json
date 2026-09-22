@@ -1,0 +1,50 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Simple Mob Catcher [Achievement Friendly]",
+    "description": "This addon will help you capture and move mobs quickly",
+    "uuid": "6a1742b1-f0f6-4340-b203-79f0798c9034",
+    "version": [
+      1,
+      0,
+      2
+    ],
+    "min_engine_version": [
+      1,
+      20,
+      30
+    ]
+  },
+  "modules": [
+    {
+      "description": "Script resources",
+      "language": "javascript",
+      "type": "script",
+      "uuid": "9624a593-4cf2-4faa-91ac-4fd86afca426",
+      "version": [
+        1,
+        0,
+        2
+      ],
+      "entry": "scripts/main.js"
+    }
+  ],
+  "dependencies": [
+    {
+      "module_name": "@minecraft/server",
+      "version":"2.3.0"
+    },
+    {
+      "module_name": "@minecraft/server-ui",
+      "version": "2.0.0"
+    },
+    {
+      "uuid": "458823c1-b98c-4ad1-84de-1f0e667d7185",
+      "version": [1,0,2]
+    }
+  ],
+  "metadata": {
+        "authors": ["Zvine"],
+        "product_type": "addon"
+        }
+}

@@ -1,0 +1,8 @@
+{
+  "resource_pack_name": "Simple Mob Catcher",
+  "texture_data": {
+    "catcher:mob_catcher":{
+      "textures" : "textures/items/catcher"
+    }
+  }
+}

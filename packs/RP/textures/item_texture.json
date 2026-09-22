@@ -1,0 +1,8 @@
+{
+  "resource_pack_name": "Manipulate Health",
+  "texture_data": {
+    "mh:health_settings":{
+      "textures" : "textures/items/health_settings"
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "format_version": "1.21.100",
+  "minecraft:recipe_shaped": {
+    "description": {
+    "identifier": "mh:health_settings"
+    },
+    
+    "tags": [ "crafting_table" ],
+
+    "pattern": [
+      "X",
+      "Y"
+    ],
+    "key": {
+      "X": {
+        "item": "minecraft:stick"
+      },
+      "Y":{
+        "item": "minecraft:dirt"
+      }
+    
+    },
+    "unlock": [
+      {
+        "item": "minecraft:stick"
+      }],
+    "result": {
+      "item": "mh:health_settings",
+      "count": 1
+    }
+  }
+}

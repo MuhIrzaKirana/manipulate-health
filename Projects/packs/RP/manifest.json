@@ -1,0 +1,39 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Simple Mob Catcher [Achievement Friendly]",
+    "description": "This addon will help you capture and move mobs quickly",
+    "uuid": "458823c1-b98c-4ad1-84de-1f0e667d7185",
+    "version": [
+      1,
+      0,
+      2
+    ],
+    "min_engine_version": [
+      1,
+      20,
+      30
+    ]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "54e69bd6-4521-4e52-bfcc-82c901bfdf65",
+      "version": [
+        1,
+        0,
+        2
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "uuid": "6a1742b1-f0f6-4340-b203-79f0798c9034",
+      "version": [
+        1,
+        0,
+        2
+      ]
+    }
+  ]
+}

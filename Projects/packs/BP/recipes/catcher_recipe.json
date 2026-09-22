@@ -1,0 +1,31 @@
+{
+  "format_version": "1.20.30",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "catcher:mob_catcher_recipe"
+    },
+    
+    "tags": [ "crafting_table" ],
+
+    "pattern": [
+      "X",
+      "Y"
+    ],
+    "key": {
+      "X": {
+        "item": "minecraft:iron_ingot"
+      },
+      "Y":{
+        "item": "minecraft:stick"
+      }
+    },
+    "unlock": [
+      {
+        "item": "minecraft:iron_ingot"
+      }],
+    "result": {
+      "item": "catcher:mob_catcher",
+      "count": 1
+    }
+  }
+}
